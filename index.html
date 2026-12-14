@@ -21,7 +21,12 @@ h1,h2,h3{color:#fff;margin:0}
 h2{font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.1;font-weight:900;letter-spacing:-.02em}
 .blue{color:var(--blue)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:22px;transition:box-shadow .25s,transform .25s,border-color .25s}
-.card:hover,.glow:hover{box-shadow:0 0 0 1px var(--blue),0 0 48px rgba(76,141,255,.35);transform:translateY(-4px);border-color:var(--blue)}
+.card:hover,.glow:hover{border-color:#E8C268;box-shadow:0 0 0 2px #E8C268,0 0 30px rgba(232,194,104,.75),0 0 80px rgba(232,194,104,.4);transform:translateY(-4px)}
+.card:hover{background:linear-gradient(160deg,rgba(232,194,104,.22),rgba(232,194,104,.06) 60%),var(--card)}
+.card:hover h3,.card:hover b,.card:hover .t,.card:hover .n,.card:hover .lbl,.card:hover .eyebrow,.card:hover em{color:#F3D48A!important}
+.row:hover .dot{border-color:#E8C268;box-shadow:0 0 30px rgba(232,194,104,.9)}
+.st:hover figcaption b{color:#F3D48A}
+.card,.glow,.dot{transition:box-shadow .25s,transform .25s,border-color .25s,background .25s}
 .glow{transition:box-shadow .25s,transform .25s}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:999px;background:var(--blue);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 10px 40px rgba(76,141,255,.45)}
 .btn:hover{background:#6AA0FF}
@@ -203,7 +208,7 @@ section{padding:84px 0}
 <figure class="st"><img class="glow" src="img/rebuild.jpg" alt="Charlie after his physique transformation" style="object-position:50% 25%"><figcaption><b>The rebuild</b>Rebuilt my body, then my brand. Topless waiter, model, then 87.2M views in a single month.</figcaption></figure>
 <figure class="st"><img class="glow" src="img/la.jpg" alt="Charlie in Los Angeles" style="object-position:50% 30%"><figcaption><b>The shift</b>I was earning but not keeping it. So I built a system and made my money work.</figcaption></figure>
 <figure class="st"><img class="glow" src="img/freedom.jpg" alt="Charlie on a villa terrace above the jungle in Bali" style="object-position:50% 35%"><figcaption><b>The freedom</b>Now I live and work from Bali. My money grows while I build, travel and train.</figcaption></figure>
-<figure class="st"><img class="glow" src="img/feel.jpg" alt="Charlie with his partner" style="object-position:50% 25%"><figcaption><b>How it feels</b>No more telling my partner, family or friends "I can't afford it". I get to say yes.</figcaption></figure>
+<figure class="st"><img class="glow" src="img/feel.jpg" alt="Charlie relaxing on the sofa in his villa" style="object-position:50% 50%"><figcaption><b>How it feels</b>No more telling my partner, family or friends "I can't afford it". I get to say yes.</figcaption></figure>
 </div>
 <h3 style="margin:56px 0 0;font-size:clamp(1.5rem,3vw,2rem)">The system I built. <span class="blue">Three moves, every month.</span></h3>
 <div class="stg">
@@ -236,8 +241,8 @@ section{padding:84px 0}
 <div class="pf">
 <div class="card glow wide"><span class="lbl lg">PORTFOLIO GROWTH</span><img src="img/growth.jpg" alt="Portfolio screenshot showing AU$115,694.42, up AU$17,696.07"><p><b>An earlier snapshot at AU$115,694.</b> It's now $145K (AUD). Built in 1 year from my own pay, invested every month.</p></div>
 <div class="card glow"><span class="lbl lg">THE CORE</span><img src="img/allocation.jpg" alt="Portfolio allocation, largest holding VOO"><p><b>The boring core.</b> My biggest holding is the S&amp;P 500, not a meme stock.</p></div>
-<div class="card glow"><span class="lbl lb">BUYS</span><img src="img/pltr.jpg" alt="Palantir chart with green dots marking each buy"><p><span class="gd">Green dots = buys.</span> I kept buying Palantir on the dips, a little at a time.</p></div>
-<div class="card glow"><span class="lbl lb">BUY</span><img src="img/irenbuy.jpg" alt="IREN chart with green buy markers, up 69.67%"><p><span class="gd">Bought IREN</span> on the way up, with a plan for when to take profit.</p></div>
+<div class="card glow"><span class="lbl lb">BUYS</span><img src="img/pltr.jpg" alt="Palantir chart with green dots marking each buy"><p><span class="gd">Green dots = buys</span> on the dips, a little at a time. <span class="rd">Red dot = a sell</span>, taking profit.</p></div>
+<div class="card glow"><span class="lbl lb">BUY</span><img src="img/irenbuy.jpg" alt="IREN chart with green buy markers, up 69.67%"><p><span class="gd">The green zone</span> is the gap between where I bought IREN and where I sold at the top.</p></div>
 <div class="card glow"><span class="lbl ls">SELL</span><img src="img/irensell.jpg" alt="IREN chart with a red dot marking a sell of $11,291.03"><p><span class="rd">Red dot = sell.</span> Took $11,291 off the table near the top.</p></div>
 <div class="card glow wide"><span class="lbl lg">REACH</span><img src="img/reach30.jpg" alt="Instagram dashboard: 87.2M views in the last 30 days"><p><b>87.2M views</b> in the last 30 days on Instagram.</p></div>
 <div class="card glow"><span class="lbl lg">AUDIENCE</span><img src="img/followers.jpg" alt="Link.me profile: 1.2M total followers"><p><b>1.2M followers</b> across Instagram, Facebook, YouTube and TikTok.</p></div>
