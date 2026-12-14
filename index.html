@@ -87,15 +87,27 @@ section{padding:84px 0}
 
 <section class="sec-alt" id="how">
 <style>
-.ph{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:36px}
-.ph .card{padding:26px}
-.ph .t{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--blue)}
-.ph h3{margin:10px 0 8px;font-size:21px}
-.ph p{margin:0;color:var(--mute);font-size:16px}
-.inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:40px}
-.inc .card{padding:20px 22px}
-.inc b{display:block;color:#fff}
-.inc span{color:var(--mute);font-size:15px}
+.tl{position:relative;max-width:980px;margin:44px auto 0;padding:0}
+.tl::before{content:"";position:absolute;left:50%;top:6px;bottom:6px;width:2px;margin-left:-1px;background:linear-gradient(var(--blue),rgba(76,141,255,.15))}
+.tl .row{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-bottom:28px}
+.tl .dot{position:absolute;left:50%;top:22px;width:40px;height:40px;margin-left:-20px;border-radius:50%;background:var(--bg);border:2px solid var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(76,141,255,.5);z-index:1}
+.tl .card{padding:24px 26px}
+.tl .row:nth-child(odd) .card{grid-column:1;text-align:right}
+.tl .row:nth-child(even) .card{grid-column:2}
+.tl .t{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--blue)}
+.tl h3{margin:8px 0 8px;font-size:21px}
+.tl p{margin:0;color:var(--mute);font-size:16px}
+.tl ul{margin:10px 0 0;padding:0;list-style:none;color:var(--mute);font-size:15px;display:grid;gap:4px}
+@media(max-width:760px){.tl::before{left:20px}.tl .dot{left:20px}.tl .row{grid-template-columns:1fr;gap:0;padding-left:58px}.tl .row:nth-child(odd) .card,.tl .row:nth-child(even) .card{grid-column:1;text-align:left}}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.g4,.g3{grid-template-columns:1fr}}
+.tile{padding:20px 22px}
+.tile b{display:block;color:#fff;font-size:17px}
+.tile span{color:var(--mute);font-size:15px}
+.tile .n{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--blue);display:block;margin-bottom:6px}
+.sub{margin:64px 0 0;text-align:center;font-size:clamp(1.4rem,2.6vw,1.8rem)}
 </style>
 <div class="w" style="text-align:center">
 <div class="eyebrow">The system · <em>4 phases</em></div>
@@ -103,19 +115,45 @@ section{padding:84px 0}
 <p style="max-width:640px;margin:14px auto 0;color:var(--mute)">Not a folder of videos you never finish. A guided 3-month mentorship that stops the money leaks, builds your safety net and puts your investing on autopilot.</p>
 </div>
 <div class="w">
-<div class="ph">
-<div class="card"><div class="t">WEEK 1 TO 2</div><h3>Audit and plan</h3><p>Track every dollar in and out, find the hidden leaks and map your plan.</p></div>
-<div class="card"><div class="t">MONTH 1 TO 2</div><h3>Stabilise</h3><p>Build a safety net, clear high-interest debt and set up a payday routine that runs itself.</p></div>
-<div class="card"><div class="t">MONTH 2 TO 3</div><h3>Automate investing</h3><p>Learn how index funds and long-term investing work, then automate it on payday.</p></div>
-<div class="card"><div class="t">MONTH 3 ONWARDS</div><h3>Compound and grow</h3><p>Raise what you invest as you earn more, without letting lifestyle creep eat it.</p></div>
+<div class="tl">
+<div class="row"><div class="dot">1</div><div class="card glow"><div class="t">WEEK 1 TO 2</div><h3>Audit and plan</h3><p>Track every dollar in and out, find the hidden leaks and map your plan.</p><ul><li>Full money audit on your real numbers</li><li>Your income, spending and debt on one page</li><li>Your 3-month plan, set on our first call</li></ul></div></div>
+<div class="row"><div class="dot">2</div><div class="card glow"><div class="t">MONTH 1 TO 2</div><h3>Stabilise</h3><p>Build a safety net, clear high-interest debt and set up a payday routine that runs itself.</p><ul><li>Emergency fund target set and started</li><li>Debt payoff order, highest interest first</li><li>Payday split: bills, life, savings, investing</li></ul></div></div>
+<div class="row"><div class="dot">3</div><div class="card glow"><div class="t">MONTH 2 TO 3</div><h3>Automate investing</h3><p>Learn how index funds and long-term investing work, then automate it on payday.</p><ul><li>How index funds and the S&amp;P 500 work</li><li>Open and set up your investing account</li><li>Automatic investing every payday</li></ul></div></div>
+<div class="row"><div class="dot">4</div><div class="card glow"><div class="t">MONTH 3 ONWARDS</div><h3>Compound and grow</h3><p>Raise what you invest as you earn more, without letting lifestyle creep eat it.</p><ul><li>Grow your income, not just cut costs</li><li>Raise your investing with every pay rise</li><li>A routine you keep for life</li></ul></div></div>
 </div>
-<div class="inc">
-<div class="card"><b>Weekly live call</b><span>With me, every week</span></div>
-<div class="card"><b>Your own money plan</b><span>Built around your real numbers</span></div>
-<div class="card"><b>9-module system</b><span>Videos, trackers and templates</span></div>
-<div class="card"><b>The Dons community</b><span>Questions answered, accountability daily</span></div>
+
+<h3 class="sub">What you get</h3>
+<div class="g4">
+<div class="card glow tile"><b>Weekly live call</b><span>With me, every week. Bring your numbers and questions.</span></div>
+<div class="card glow tile"><b>Your own money plan</b><span>Built around your real income and goals.</span></div>
+<div class="card glow tile"><b>9-module system</b><span>Short videos you can watch in a week.</span></div>
+<div class="card glow tile"><b>Trackers and templates</b><span>Budget, debt payoff and payday split, ready to use.</span></div>
+<div class="card glow tile"><b>The Dons community</b><span>Questions answered, accountability daily.</span></div>
+<div class="card glow tile"><b>Payday autopilot</b><span>Step-by-step set-up so it runs without you.</span></div>
+<div class="card glow tile"><b>Investing explained</b><span>Index funds, risk and long-term investing in plain English.</span></div>
+<div class="card glow tile"><b>Progress check-ins</b><span>We track your net worth each month so you see it move.</span></div>
 </div>
-<div style="text-align:center;margin-top:40px"><a class="btn" href="#apply">Apply for a free call &#8593;</a></div>
+
+<h3 class="sub">The 9 modules</h3>
+<div class="g3">
+<div class="card glow tile"><span class="n">MODULE 1</span><b>Start here</b><span>Your goals and your starting point</span></div>
+<div class="card glow tile"><span class="n">MODULE 2</span><b>Find your money</b><span>Where it really goes each month</span></div>
+<div class="card glow tile"><span class="n">MODULE 3</span><b>Build your money system</b><span>Accounts and a payday split</span></div>
+<div class="card glow tile"><span class="n">MODULE 4</span><b>Fix your habits</b><span>Spending triggers and lifestyle creep</span></div>
+<div class="card glow tile"><span class="n">MODULE 5</span><b>Get out of debt</b><span>A clear order to pay it off</span></div>
+<div class="card glow tile"><span class="n">MODULE 6</span><b>Build your safety net</b><span>An emergency fund that lets you sleep</span></div>
+<div class="card glow tile"><span class="n">MODULE 7</span><b>Investing basics</b><span>How the market and index funds work</span></div>
+<div class="card glow tile"><span class="n">MODULE 8</span><b>Automate and compound</b><span>Set it, raise it, let time work</span></div>
+<div class="card glow tile"><span class="n">MODULE 9</span><b>Protect and level up</b><span>Keep what you build and grow your income</span></div>
+</div>
+
+<h3 class="sub">What's involved from you</h3>
+<div class="g3">
+<div class="card glow tile"><b>1 to 2 hours a week</b><span>Plus the weekly call. That's it.</span></div>
+<div class="card glow tile"><b>3 months, minimum</b><span>Long enough to build habits that stick.</span></div>
+<div class="card glow tile"><b>Any amount to start</b><span>No big lump sum needed. Honesty about your numbers is.</span></div>
+</div>
+<div style="text-align:center;margin-top:44px"><a class="btn" href="#apply">Apply for a free call &#8593;</a></div>
 </div>
 </section>
 
@@ -148,7 +186,9 @@ section{padding:84px 0}
 
 <section class="sec-alt">
 <style>
-.stg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:32px}
+.stg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+@media(max-width:900px){.stg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.stg{grid-template-columns:1fr}}
 .st{margin:0}
 .st img{display:block;width:100%;height:280px;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
 .st figcaption{margin-top:12px;color:var(--mute);font-size:15px}
@@ -162,6 +202,8 @@ section{padding:84px 0}
 <figure class="st"><img class="glow" src="img/airport.jpg" alt="Charlie in hi-vis at an airport hangar" style="object-position:50% 45%"><figcaption><b>The grind</b>Moved to Australia at 18 for football. Ended up on airport shifts. Paycheck in, paycheck gone.</figcaption></figure>
 <figure class="st"><img class="glow" src="img/rebuild.jpg" alt="Charlie after his physique transformation" style="object-position:50% 25%"><figcaption><b>The rebuild</b>Rebuilt my body, then my brand. Topless waiter, model, then 87.2M views in a single month.</figcaption></figure>
 <figure class="st"><img class="glow" src="img/la.jpg" alt="Charlie in Los Angeles" style="object-position:50% 30%"><figcaption><b>The shift</b>I was earning but not keeping it. So I built a system and made my money work.</figcaption></figure>
+<figure class="st"><img class="glow" src="img/freedom.jpg" alt="Charlie on a villa terrace above the jungle in Bali" style="object-position:50% 35%"><figcaption><b>The freedom</b>Now I live and work from Bali. My money grows while I build, travel and train.</figcaption></figure>
+<figure class="st"><img class="glow" src="img/feel.jpg" alt="Charlie with his partner" style="object-position:50% 25%"><figcaption><b>How it feels</b>No more telling my partner, family or friends "I can't afford it". I get to say yes.</figcaption></figure>
 </div>
 <h3 style="margin:56px 0 0;font-size:clamp(1.5rem,3vw,2rem)">The system I built. <span class="blue">Three moves, every month.</span></h3>
 <div class="stg">
@@ -183,11 +225,24 @@ section{padding:84px 0}
 <div class="w">
 <div class="eyebrow">The proof</div>
 <h2 style="margin-top:12px">$145K (AUD), built in 1 year. <span class="blue">On my own money.</span></h2>
+<style>
+.pf{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.pf .wide{grid-column:span 2}
+@media(max-width:900px){.pf{grid-template-columns:1fr!important}.pf .wide{grid-column:auto}}
+.pf .lbl{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.12em;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.lb{background:rgba(52,211,153,.12);color:#34D399}.ls{background:rgba(255,107,107,.12);color:#FF8A8A}.lg{background:rgba(76,141,255,.14);color:var(--blue)}
+.gd{color:#34D399;font-weight:700}.rd{color:#FF8A8A;font-weight:700}
+</style>
 <div class="pf">
-<div class="card"><img src="img/allocation.jpg" alt="Portfolio allocation, largest holding VOO"><p><b>The boring core.</b> My biggest holding is the S&amp;P 500, not a meme stock.</p></div>
-<div class="card"><img src="img/reach30.jpg" alt="Instagram dashboard: 87.2M views in the last 30 days"><p><b>87.2M views</b> in the last 30 days on Instagram.</p></div>
-<div class="card"><img src="img/followers.jpg" alt="Link.me profile: 1.2M total followers"><p><b>1.2M followers</b> across Instagram, Facebook, YouTube and TikTok.</p></div>
+<div class="card glow wide"><span class="lbl lg">PORTFOLIO GROWTH</span><img src="img/growth.jpg" alt="Portfolio screenshot showing AU$115,694.42, up AU$17,696.07"><p><b>An earlier snapshot at AU$115,694.</b> It's now $145K (AUD). Built in 1 year from my own pay, invested every month.</p></div>
+<div class="card glow"><span class="lbl lg">THE CORE</span><img src="img/allocation.jpg" alt="Portfolio allocation, largest holding VOO"><p><b>The boring core.</b> My biggest holding is the S&amp;P 500, not a meme stock.</p></div>
+<div class="card glow"><span class="lbl lb">BUYS</span><img src="img/pltr.jpg" alt="Palantir chart with green dots marking each buy"><p><span class="gd">Green dots = buys.</span> I kept buying Palantir on the dips, a little at a time.</p></div>
+<div class="card glow"><span class="lbl lb">BUY</span><img src="img/irenbuy.jpg" alt="IREN chart with green buy markers, up 69.67%"><p><span class="gd">Bought IREN</span> on the way up, with a plan for when to take profit.</p></div>
+<div class="card glow"><span class="lbl ls">SELL</span><img src="img/irensell.jpg" alt="IREN chart with a red dot marking a sell of $11,291.03"><p><span class="rd">Red dot = sell.</span> Took $11,291 off the table near the top.</p></div>
+<div class="card glow wide"><span class="lbl lg">REACH</span><img src="img/reach30.jpg" alt="Instagram dashboard: 87.2M views in the last 30 days"><p><b>87.2M views</b> in the last 30 days on Instagram.</p></div>
+<div class="card glow"><span class="lbl lg">AUDIENCE</span><img src="img/followers.jpg" alt="Link.me profile: 1.2M total followers"><p><b>1.2M followers</b> across Instagram, Facebook, YouTube and TikTok.</p></div>
 </div>
+<p style="margin-top:22px;color:var(--mute);font-size:13px">These are my own trades, shown to explain how I think. They are not advice or tips, and past results do not promise future returns.</p>
 </div>
 </section>
 
