@@ -81,6 +81,28 @@ section{padding:84px 0}
 #apply .small a{color:#2F6FE0}
 </style>
 <div class="w">
+<div id="founder" style="max-width:720px;margin:0 auto 18px;border-radius:20px;padding:18px 22px;background:linear-gradient(135deg,rgba(232,194,104,.18),rgba(232,194,104,.06));box-shadow:0 0 0 1.5px #E8C268;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+ <div><div style="font-weight:800;font-size:13px;letter-spacing:.16em;color:#F3D48A">FOUNDER PRICE</div>
+ <div style="font-weight:800;font-size:19px;color:#fff;margin-top:4px">Join at the founder price before it goes up</div>
+ <div id="fd-spots" style="color:#E7ECF5;font-size:15px;margin-top:4px">Only a small number of founder spots</div></div>
+ <div id="fd-timer" style="display:none;text-align:right"><div style="font-size:12px;letter-spacing:.14em;color:#F3D48A;font-weight:800">ENDS IN</div><div id="fd-clock" style="font:800 30px Inter,system-ui,sans-serif;color:#fff;font-variant-numeric:tabular-nums">00:00:00</div></div>
+</div>
+<script>
+/* Edit these two lines with REAL numbers only.
+   FOUNDER_DEADLINE: when the founder price really ends, e.g. '2026-12-31T23:59:00+08:00' (null = no timer).
+   FOUNDER_SPOTS: how many founder spots are really left (null = no number shown). */
+const FOUNDER_DEADLINE=null;
+const FOUNDER_SPOTS=null;
+(function(){
+ if(FOUNDER_SPOTS!==null){document.getElementById('fd-spots').textContent=FOUNDER_SPOTS+(FOUNDER_SPOTS===1?' founder spot left':' founder spots left');}
+ if(!FOUNDER_DEADLINE)return;
+ const end=new Date(FOUNDER_DEADLINE).getTime(),t=document.getElementById('fd-timer'),c=document.getElementById('fd-clock');
+ function tick(){const ms=end-Date.now();if(ms<=0){document.getElementById('founder').style.display='none';return;}
+  t.style.display='block';const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4),x=Math.floor(ms%6e4/1e3);
+  c.textContent=(h>99?h:String(h).padStart(2,'0'))+':'+String(m).padStart(2,'0')+':'+String(x).padStart(2,'0');setTimeout(tick,1000);}
+ tick();
+})();
+</script>
 <div class="box">
 <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><div style="font-weight:800;font-size:13px;letter-spacing:.16em;color:#2F6FE0">WEALTH TRACK APPLICATION</div><div class="small" style="font-weight:700">Limited spots each month</div></div>
 <div class="bar" aria-hidden="true"><i id="ap-bar"></i></div>
@@ -244,6 +266,9 @@ section{padding:84px 0}
 <div class="card glow"><span class="lbl lb">BUYS</span><img src="img/pltr.jpg" alt="Palantir chart with green dots marking each buy"><p><span class="gd">Green dots = buys</span> on the dips, a little at a time. <span class="rd">Red dot = a sell</span>, taking profit.</p></div>
 <div class="card glow"><span class="lbl lb">BUY</span><img src="img/irenbuy.jpg" alt="IREN chart with green buy markers, up 69.67%"><p><span class="gd">The green zone</span> is the gap between where I bought IREN and where I sold at the top.</p></div>
 <div class="card glow"><span class="lbl ls">SELL</span><img src="img/irensell.jpg" alt="IREN chart with a red dot marking a sell of $11,291.03"><p><span class="rd">Red dot = sell.</span> Took $11,291 off the table near the top.</p></div>
+<div class="card glow"><span class="lbl lb">BUY THE DIP</span><img src="img/chart_dip.jpg" alt="1-year chart with a green buy dot at the lowest point of the drop"><p><span class="gd">Bought at the bottom of the drop.</span> When the market fell, most people panicked. That's when I added. It's climbed since.</p></div>
+<div class="card glow"><span class="lbl lb">BUYING SLOWLY</span><img src="img/chart_dca.jpg" alt="1-year chart with green buy dots on each dip, position up 16.02%"><p><span class="gd">Small buys on every dip</span>, not one big bet. Look where the dots sit: always on the way down. My position is up 16%.</p></div>
+<div class="card glow"><span class="lbl lg">HOLD LONG TERM</span><img src="img/chart_hold.jpg" alt="5-year chart up 52.98% with green buy dots, position up 10.93%"><p><b>Up 53% over 5 years.</b> I keep adding on the dips and hold. The drops are where you buy, the years are where it grows.</p></div>
 <div class="card glow wide"><span class="lbl lg">REACH</span><img src="img/reach30.jpg" alt="Instagram dashboard: 87.2M views in the last 30 days"><p><b>87.2M views</b> in the last 30 days on Instagram.</p></div>
 <div class="card glow"><span class="lbl lg">AUDIENCE</span><img src="img/followers.jpg" alt="Link.me profile: 1.2M total followers"><p><b>1.2M followers</b> across Instagram, Facebook, YouTube and TikTok.</p></div>
 </div>
